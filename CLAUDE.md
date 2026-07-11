@@ -1,0 +1,19 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+A personal GitHub Pages site (`sramirezochoa.github.io`) for Saul Ramirez Ochoa — a single-page resume/portfolio. It is a static Jekyll site built automatically by GitHub Pages; there is no local build tooling (no Gemfile, no package.json) checked into the repo.
+
+## Structure
+
+- `index.md` — the entire page content (bio + technology portfolio), rendered through the site's Jekyll theme. This is the only content file to edit for text changes.
+- `_config.yml` — Jekyll site config: sets `theme: jekyll-theme-slate`, site `title`, and `description`.
+- `static/` — static assets referenced from `index.md` (e.g. the downloadable resume PDF).
+
+## Working in this repo
+
+- There is no build/test/lint pipeline in the repo — GitHub Pages builds and serves the Jekyll site remotely on push. Changes are verified by pushing to the default branch and checking the live site.
+- If local preview is ever needed, it would require adding standard Jekyll/Bundler setup (`Gemfile`, `bundle exec jekyll serve`) — this is not currently present, so don't assume those commands work out of the box.
+- Content is authored directly in Markdown with occasional inline HTML/Liquid attributes (e.g. `{:target="_blank"}` for links opening in a new tab).
