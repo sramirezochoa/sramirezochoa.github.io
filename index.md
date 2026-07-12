@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 <div align="center">
 
 # Saul Ramirez Ochoa
