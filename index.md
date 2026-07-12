@@ -186,7 +186,7 @@ A few things I've built or used along the way — more to come as I keep tinkeri
 | [interview-manager-ui](https://github.com/sramirezochoa/interview-manager-ui){:target="_blank"} | JavaScript front end for managing interviews |
 | [data-extractor-claude-batch](https://github.com/sramirezochoa/data-extractor-claude-batch){:target="_blank"} | Java-based batch data extraction, built with Claude |
 | [vault-local-secrets](https://github.com/sramirezochoa/vault-local-secrets){:target="_blank"} | Shell tooling for managing local secrets with Vault |
-| [Employees Full Demo](https://github.com/datacharmer/test_db.git){:target="_blank"} | Reference repo used to stand up a full sample employees database |
+| [alpaca-trading-bot](https://github.com/sramirezochoa/alpaca-trading-bot){:target="_blank"} | Java trading bot built on the Alpaca Markets API |
 
 👉 [Explore all my repos on GitHub](https://github.com/sramirezochoa/){:target="_blank"}
 
