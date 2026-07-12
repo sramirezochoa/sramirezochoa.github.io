@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 # Saul Ramirez Ochoa
 
@@ -196,7 +196,7 @@ A few things I've built or used along the way — more to come as I keep tinkeri
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 📄 **[Download my full résumé](docs/Saul_Ramirez_CV.pdf){:target="_blank"}** &nbsp;·&nbsp; 🔗 **[Connect on LinkedIn](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}**
 
