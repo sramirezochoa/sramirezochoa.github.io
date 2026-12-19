@@ -35,7 +35,13 @@
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![AI-assisted development](https://img.shields.io/badge/AI--assisted%20development-6E56CF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-6E56CF?style=flat-square)
+![Templates](https://img.shields.io/badge/Templates-6E56CF?style=flat-square)
+![Prompting](https://img.shields.io/badge/Prompting-6E56CF?style=flat-square)
+![Commands](https://img.shields.io/badge/Commands-6E56CF?style=flat-square)
+![Tools](https://img.shields.io/badge/Tools-6E56CF?style=flat-square)
 
 **Data**
 
