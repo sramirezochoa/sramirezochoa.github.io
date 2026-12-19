@@ -17,3 +17,19 @@ details[open] { margin-bottom: 1.2em; }
 
 // Footer note with the CV version
 .cv-version { text-align: center; font-size: 0.8em; color: #999; margin-top: 1.5em; }
+
+// ---------- Skills in the left panel ----------
+// The theme pins the left header and footer in place; let them scroll with
+// the page so the longer left column (name + skills) never gets cut off.
+header, footer { position: static; }
+.skills { float: left; clear: left; width: 270px; }
+.skills h2 { font-size: 18px; margin: 10px 0 8px; }
+.skills p { margin: 0 0 6px; font-size: 14px; }
+.skills img { margin: 0 2px 3px 0; }
+footer { clear: left; padding-top: 30px; }
+
+@media print, screen and (max-width: 960px) {
+  // Phones: name, then main content, then skills, then footer.
+  .wrapper { display: flex; flex-direction: column; }
+  header { order: 1; } section { order: 2; } .skills { order: 3; float: none; width: auto; } footer { order: 4; }
+}
