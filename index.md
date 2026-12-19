@@ -8,7 +8,7 @@ layout: default
 
 ### Java Tech Lead · Solution Architect · Applied AI · Business & Support Analyst
 
-📍 Aguascalientes, Mexico &nbsp;·&nbsp; ✉️ sramirezochoa@gmail.com &nbsp;·&nbsp; 📞 +52&nbsp;449&nbsp;769&nbsp;4603
+📍 Aguascalientes, Mexico &nbsp;·&nbsp; ✉️ sramirezochoa@gmail.com &nbsp;·&nbsp; <span class="nowrap">📞 +52 449 769 4603</span>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn%20%C2%B7%20sramirezochoa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
 [![GitHub](https://img.shields.io/badge/GitHub%20%C2%B7%20sramirezochoa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sramirezochoa/){:target="_blank"}
