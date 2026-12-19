@@ -8,11 +8,14 @@ layout: default
 
 ### Java Tech Lead · Solution Architect · Applied AI · Business & Support Analyst
 
-📍 Aguascalientes, Mexico &nbsp;·&nbsp; ✉️ sramirezochoa@gmail.com
+📍 Aguascalientes, Mexico &nbsp;·&nbsp; ✉️ sramirezochoa@gmail.com &nbsp;·&nbsp; <span class="nowrap">📞 +52 449 769 4603</span>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sramirezochoa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
-[![GitHub](https://img.shields.io/badge/GitHub-sramirezochoa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sramirezochoa/){:target="_blank"}
-[![Resume](https://img.shields.io/badge/Download-Resume-2ea44f?style=flat-square&logo=readdotcv&logoColor=white)](docs/Saul_Ramirez_CV.pdf){:target="_blank"}
+[![LinkedIn](https://img.shields.io/badge/LinkedIn%20%C2%B7%20sramirezochoa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
+[![GitHub](https://img.shields.io/badge/GitHub%20%C2%B7%20sramirezochoa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sramirezochoa/){:target="_blank"}
+[![Resume](https://img.shields.io/badge/Download%20%C2%B7%20Resume-2ea44f?style=flat-square&logo=readdotcv&logoColor=white)](docs/Saul_Ramirez_CV.pdf){:target="_blank"}
+[![WhatsApp](https://img.shields.io/badge/WhatsApp%20%C2%B7%20Message%20me-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/524497694603?text=Hi%20Saul%2C%20I%20found%20your%20profile%20on%20sramirezochoa.github.io%20and%20would%20like%20to%20get%20in%20touch.){:target="_blank"}
+
+<p class="wa-note">💬 <strong>Please message me on WhatsApp before calling</strong>, so I know who you are and can get back to you.</p>
 
 </div>
 
@@ -158,8 +161,9 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 <div align="center" markdown="1">
 
-[![Resume](https://img.shields.io/badge/Download-Resume-2ea44f?style=flat-square&logo=readdotcv&logoColor=white)](docs/Saul_Ramirez_CV.pdf){:target="_blank"}
-[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
+[![Resume](https://img.shields.io/badge/Download%20%C2%B7%20Resume-2ea44f?style=flat-square&logo=readdotcv&logoColor=white)](docs/Saul_Ramirez_CV.pdf){:target="_blank"}
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20%C2%B7%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
+[![WhatsApp](https://img.shields.io/badge/WhatsApp%20%C2%B7%20Message%20me-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/524497694603?text=Hi%20Saul%2C%20I%20found%20your%20profile%20on%20sramirezochoa.github.io%20and%20would%20like%20to%20get%20in%20touch.){:target="_blank"}
 
 </div>
 
