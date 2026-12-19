@@ -9,8 +9,8 @@ A personal GitHub Pages site (`sramirezochoa.github.io`) for Saul Ramirez Ochoa 
 ## Structure
 
 - `index.md` — the entire page content (bio + technology portfolio), rendered through the site's Jekyll theme. This is the only content file to edit for text changes.
-- `_config.yml` — Jekyll site config: sets `theme: jekyll-theme-slate`, site `title`, and `description`.
-- `static/` — static assets referenced from `index.md` (e.g. the downloadable resume PDF).
+- `_config.yml` — Jekyll site config: sets `theme: jekyll-theme-minimal`, site `title`, and `description`.
+- `docs/`, `assets/` — static assets referenced from `index.md` — `docs/Saul_Ramirez_CV.pdf` (the downloadable resume, published from the CV project) and `assets/thumbnail.png` (social preview).
 
 ## Working in this repo
 
