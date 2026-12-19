@@ -88,7 +88,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 ## 💼 Experience
 
-<details open>
+<details open markdown="1">
 <summary><strong>Java Tech Lead / Microservices Developer / L3 Support</strong> — Capgemini &nbsp;|&nbsp; 10/2024 – Present &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Design, build, and maintain ~15 Spring Boot REST APIs running on OpenShift (Kubernetes) for a high-availability banking platform.
@@ -101,7 +101,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Senior Java Software Engineer / Data & Functional Analyst / L2 and L3 Support Analyst</strong> — Sensata Technologies &nbsp;|&nbsp; 01/2013 – 08/2024 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Built enterprise application modules, ran system migrations, and integrated acquired businesses into Sensata's systems. Owned Oracle Agile PLM and its integrations with Oracle ERP.
@@ -114,7 +114,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Senior Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 08/2012 – 12/2012 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Developed and supported modules of enterprise applications.
@@ -123,7 +123,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Java Backend Developer Lead / Senior Developer</strong> — Hildebrando &nbsp;|&nbsp; 11/2011 – 08/2012 &nbsp;|&nbsp; Aguascalientes, Mexico & Dallas, TX</summary>
 
 - Built applications from scratch, both full stack and backend only, and coordinated work between offshore and nearshore teams. Gathered and analyzed requirements directly with the client.
@@ -136,7 +136,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Java Tech Lead / Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 02/2008 – 11/2011 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Led the design, development, and deployment of enterprise applications.
@@ -150,7 +150,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Java Software Engineer</strong> — Quarksoft &nbsp;|&nbsp; 11/2006 – 02/2008 &nbsp;|&nbsp; León, Guanajuato & Mexico City</summary>
 
 - Java developer and business analyst for banking clients.
@@ -162,7 +162,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Software Developer (Junior to Mid-level)</strong> — VersionTI &nbsp;|&nbsp; 05/2003 – 11/2006 &nbsp;|&nbsp; León, Guanajuato</summary>
 
 - Built Windows desktop apps and supported mobile apps for mid-size manufacturers in footwear, candy, and construction, including integrations with ASPEL and COI accounting systems.
