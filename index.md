@@ -186,24 +186,32 @@ I love picking up new tools, languages, and technologies — not always becoming
 - **Spanish** — Native
 - **English** — Professional working proficiency (C1)
 
-## 📂 Projects & Repositories
+## 📂 Repositories
 
-A few things I've built or used along the way — more to come as I keep tinkering:
+**Public**
 
 | Repo | Description |
 |---|---|
 | [interview-manager-ui](https://github.com/sramirezochoa/interview-manager-ui){:target="_blank"} | JavaScript front end for managing interviews |
 | [data-extractor-claude-batch](https://github.com/sramirezochoa/data-extractor-claude-batch){:target="_blank"} | Java-based batch data extraction, built with Claude |
 | [vault-local-secrets](https://github.com/sramirezochoa/vault-local-secrets){:target="_blank"} | Shell tooling for managing local secrets with Vault |
-| [alpaca-trading-bot](https://github.com/sramirezochoa/alpaca-trading-bot){:target="_blank"} | Java trading bot built on the Alpaca Markets API |
 
-👉 [Explore all my repos on GitHub](https://github.com/sramirezochoa/){:target="_blank"}
+**Private**
+
+| Repo | Description |
+|---|---|
+| truck-bot 🔒 | Slack chatbot for a small trucking and warehouse company |
+| whatsapp-campaing-bot-001 🔒 | Bot for running WhatsApp marketing campaigns |
+| alpaca-trading-bot 🔒 | Trading bot built on the Alpaca Markets API |
+
+*Plus private projects for clients (APIs and integrations) that I can't share publicly. Happy to walk through them in an interview.*
 
 ---
 
 <div align="center" markdown="1">
 
-📄 **[Download my full résumé](docs/Saul_Ramirez_CV.pdf){:target="_blank"}** &nbsp;·&nbsp; 🔗 **[Connect on LinkedIn](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}**
+[![Resume](https://img.shields.io/badge/Download-Resume-2ea44f?style=flat-square&logo=readdotcv&logoColor=white)](docs/Saul_Ramirez_CV.pdf){:target="_blank"}
+[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}
 
 </div>
 
