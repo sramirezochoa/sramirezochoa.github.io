@@ -33,3 +33,6 @@ footer { clear: left; padding-top: 30px; }
   .wrapper { display: flex; flex-direction: column; }
   header { order: 1; } section { order: 2; } .skills { order: 3; float: none; width: auto; } footer { order: 4; }
 }
+
+// WhatsApp-first contact note under the header badges
+.wa-note { font-size: 0.85em; color: #666; margin-top: 6px; }
