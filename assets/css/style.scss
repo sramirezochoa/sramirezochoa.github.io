@@ -3,11 +3,47 @@
 
 @import "{{ site.theme }}";
 
-// Even spacing between page sections
-section h2 { margin-top: 2.2em; }
-section h2 + p.hint { margin-top: -0.6em; }
+// ---------- Two-column resume layout ----------
+// Desktop: left column = profile (name, contact) + details (skills, certs,
+// education, languages); right column = about, experience, repositories.
+// Phone: profile, then main content, then details.
+body { padding: 40px 24px; }
 
-// Experience: collapsed roles with a subtle expand cue
+.page {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "profile main" "details main";
+  column-gap: 56px;
+}
+.profile { grid-area: profile; }
+.details { grid-area: details; }
+.main    { grid-area: main; min-width: 0; }
+
+.profile, .details {
+  background: #f6f8fa;
+  padding: 26px 26px 10px;
+}
+.profile { border-radius: 10px 10px 0 0; }
+.details { border-radius: 0 0 10px 10px; padding-top: 0; align-self: start; }
+
+.profile h1 { font-size: 30px; line-height: 1.15; margin: 0 0 10px; }
+.profile h3 { font-size: 15px; line-height: 1.45; color: #555; margin: 0 0 16px; }
+.profile p { font-size: 14px; }
+
+.details h2 { font-size: 18px; margin: 26px 0 10px; padding-top: 18px; border-top: 1px solid #e3e6ea; }
+.details p { margin: 0 0 6px; }
+.details ul { padding-left: 18px; font-size: 13.5px; }
+.details li { margin-bottom: 4px; }
+.details img { margin: 0 2px 4px 0; }
+
+// ---------- Main column ----------
+.main h2 { margin-top: 2.2em; }
+.main > h2:first-child { margin-top: 0; }
+.main h2 + p.hint { margin-top: -0.6em; }
+
 details { margin: 0 0 0.6em; }
 details summary { cursor: pointer; }
 details summary:hover strong { text-decoration: underline; }
@@ -15,5 +51,17 @@ details[open] { margin-bottom: 1.2em; }
 .hint { font-size: 0.85em; color: #888; font-style: italic; }
 .dur { color: #888; white-space: nowrap; }
 
-// Footer note with the CV version
 .cv-version { text-align: center; font-size: 0.8em; color: #999; margin-top: 1.5em; }
+.credit { position: static; float: none; width: auto; margin-top: 40px; color: #aaa; text-align: center; }
+
+@media (max-width: 860px) {
+  body { padding: 20px 16px; }
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "profile" "main" "details";
+  }
+  .profile { border-radius: 10px; margin-bottom: 28px; }
+  .details { border-radius: 10px; margin-top: 28px; padding-top: 4px; }
+  .details h2:first-child { border-top: 0; }
+}
