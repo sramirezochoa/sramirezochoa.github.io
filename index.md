@@ -88,8 +88,10 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 ## 💼 Experience
 
-<details open markdown="1">
-<summary><strong>Java Tech Lead / Microservices Developer / L3 Support</strong> — Capgemini &nbsp;|&nbsp; 10/2024 – Present &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
+<p class="hint">Click a role to see the details.</p>
+
+<details markdown="1">
+<summary><strong>Java Tech Lead / Microservices Developer / L3 Support</strong> — Capgemini &nbsp;|&nbsp; 10/2024 – Present <span class="dur" data-from="10/2024">(2 yrs 3 mos)</span> &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Design, build, and maintain ~15 Spring Boot REST APIs running on OpenShift (Kubernetes) for a high-availability banking platform.
 - Lead a team of up to 5 engineers in Agile sprints, guiding technical decisions and owning delivery.
@@ -102,7 +104,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Senior Java Software Engineer / Data & Functional Analyst / L2 and L3 Support Analyst</strong> — Sensata Technologies &nbsp;|&nbsp; 01/2013 – 08/2024 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
+<summary><strong>Senior Java Software Engineer / Data & Functional Analyst / L2 and L3 Support Analyst</strong> — Sensata Technologies &nbsp;|&nbsp; 01/2013 – 08/2024 <span class="dur">(11 yrs 8 mos)</span> &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Built enterprise application modules, ran system migrations, and integrated acquired businesses into Sensata's systems. Owned Oracle Agile PLM and its integrations with Oracle ERP.
 - Administered Oracle Agile PLM, including security, user roles, and object management.
@@ -115,7 +117,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Senior Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 08/2012 – 12/2012 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
+<summary><strong>Senior Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 08/2012 – 12/2012 <span class="dur">(5 mos)</span> &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Developed and supported modules of enterprise applications.
 - Developed and maintained enterprise modules in Java, JSF/JSP, and SQL Server, deployed on JBoss.
@@ -124,7 +126,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Java Backend Developer Lead / Senior Developer</strong> — Hildebrando &nbsp;|&nbsp; 11/2011 – 08/2012 &nbsp;|&nbsp; Aguascalientes, Mexico & Dallas, TX</summary>
+<summary><strong>Java Backend Developer Lead / Senior Developer</strong> — Hildebrando &nbsp;|&nbsp; 11/2011 – 08/2012 <span class="dur">(10 mos)</span> &nbsp;|&nbsp; Aguascalientes, Mexico & Dallas, TX</summary>
 
 - Built applications from scratch, both full stack and backend only, and coordinated work between offshore and nearshore teams. Gathered and analyzed requirements directly with the client.
 - Developed Java applications on Oracle and DB2, tuning queries to improve performance.
@@ -137,7 +139,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Java Tech Lead / Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 02/2008 – 11/2011 &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
+<summary><strong>Java Tech Lead / Java Software Engineer</strong> — Softtek &nbsp;|&nbsp; 02/2008 – 11/2011 <span class="dur">(3 yrs 10 mos)</span> &nbsp;|&nbsp; Aguascalientes, Mexico</summary>
 
 - Led the design, development, and deployment of enterprise applications.
 - Acted as the go-to technical reference for the team across Java, databases, and application servers, unblocking developers and speeding up delivery.
@@ -151,7 +153,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Java Software Engineer</strong> — Quarksoft &nbsp;|&nbsp; 11/2006 – 02/2008 &nbsp;|&nbsp; León, Guanajuato & Mexico City</summary>
+<summary><strong>Java Software Engineer</strong> — Quarksoft &nbsp;|&nbsp; 11/2006 – 02/2008 <span class="dur">(1 yr 4 mos)</span> &nbsp;|&nbsp; León, Guanajuato & Mexico City</summary>
 
 - Java developer and business analyst for banking clients.
 - Developed Java applications with Spring, Hibernate, and J2EE on MySQL, PostgreSQL, and DB2.
@@ -163,7 +165,7 @@ I love picking up new tools, languages, and technologies — not always becoming
 </details>
 
 <details markdown="1">
-<summary><strong>Software Developer (Junior to Mid-level)</strong> — VersionTI &nbsp;|&nbsp; 05/2003 – 11/2006 &nbsp;|&nbsp; León, Guanajuato</summary>
+<summary><strong>Software Developer (Junior to Mid-level)</strong> — VersionTI &nbsp;|&nbsp; 05/2003 – 11/2006 <span class="dur">(3 yrs 7 mos)</span> &nbsp;|&nbsp; León, Guanajuato</summary>
 
 - Built Windows desktop apps and supported mobile apps for mid-size manufacturers in footwear, candy, and construction, including integrations with ASPEL and COI accounting systems.
 - Developed applications in VB6 and VB.NET with SQL Server and Access.
@@ -183,10 +185,6 @@ I love picking up new tools, languages, and technologies — not always becoming
 
 - **Spanish** — Native
 - **English** — Professional working proficiency (C1)
-
-## ⚖️ Outside of Work
-
-Working &nbsp;·&nbsp; Family time &nbsp;·&nbsp; Working out &nbsp;·&nbsp; Vacations
 
 ## 📂 Projects & Repositories
 
@@ -208,3 +206,17 @@ A few things I've built or used along the way — more to come as I keep tinkeri
 📄 **[Download my full résumé](docs/Saul_Ramirez_CV.pdf){:target="_blank"}** &nbsp;·&nbsp; 🔗 **[Connect on LinkedIn](https://www.linkedin.com/in/sramirezochoa/){:target="_blank"}**
 
 </div>
+
+<p class="cv-version">Résumé linked on this page: CV v{{ site.cv_version }} · {{ site.cv_updated }}</p>
+
+<script>
+// Keep "Present" durations current between site builds.
+document.querySelectorAll('.dur[data-from]').forEach(function (el) {
+  var p = el.dataset.from.split('/'), now = new Date();
+  var n = (now.getFullYear() - +p[1]) * 12 + (now.getMonth() + 1 - +p[0]) + 1;
+  var y = Math.floor(n / 12), m = n % 12, out = [];
+  if (y) out.push(y + ' yr' + (y > 1 ? 's' : ''));
+  if (m) out.push(m + ' mo' + (m > 1 ? 's' : ''));
+  el.textContent = '(' + out.join(' ') + ')';
+});
+</script>
