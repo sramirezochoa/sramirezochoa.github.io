@@ -23,7 +23,7 @@ layout: default
 
 ## 👋 About Me
 
-Java Tech Lead and Solution Architect with **20+ years** designing, building, and supporting enterprise applications, microservices, and system integrations in manufacturing, finance, and technology.
+Java Tech Lead and Solution Architect with **20+ years** designing, building, and supporting enterprise applications, microservices, and system integrations in manufacturing, banking, and financial services.
 
 Claude Certified Architect (Professional) and AWS Certified Cloud and AI Practitioner, with hands-on experience in Spring Boot, MuleSoft, and hybrid cloud architectures. I've led cross-functional teams, run complex migrations, and integrated acquired companies into enterprise systems. Currently applying LLMs and AI-assisted development to speed up delivery on enterprise Java teams.
 
